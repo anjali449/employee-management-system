@@ -1,0 +1,1 @@
+departments = ["IT", "HR", "Finance"]
